@@ -697,8 +697,9 @@ can match that enchantment while the item's explicit affixes are still hidden.
 removes them all (`ItemStates`).
 They are saved with the item in characters and stash tabs; a save from before reads as none of them.
 Uniques that PoB marks Shaper or Elder Item carry it in their definition (25 of them).
-`ItemRolls.Fracture` refuses influenced and synthesised items (`ItemErrorCannotFractureSpecialItems`, "Cannot Fracture
-Influenced or Fractured Items", and poewiki for synthesised); a split item stays eligible.
+`ItemRolls.Fracture` refuses influenced items (`ItemErrorCannotFractureSpecialItems`, `0x11D5`, "Cannot Fracture
+Influenced or Fractured Items.") and synthesised items (`ItemErrorCannotApplyToSyntheticItem`, `0x11D0`, "Cannot apply
+to Synthesised Items."); a split item stays eligible.
 Tests pin the bytes, the saves, the tags and the refusals.
 
 Live 2026-10-30, on a rare Iron Ring with `/item_state`, read from the client's Ctrl+C text and tooltip:
@@ -1245,8 +1246,7 @@ Unknown: the real reveal weights (the scarab drop weights stand in).
 `CurrencyFractureRare`, same handler (0x71, 0x72 with Shift). As the official orb: an identified rare item with at
 least four explicit mods, not corrupted, mirrored, vestigial or already fractured, on a supported non-`Unmodifiable`
 base whose `ItemClasses.CanBeFractured` is set, has one random explicit mod fractured (`ItemRolls.Fracture`).
-Metamod-protected
-mods are eligible: the orb does not respect metamods. The mod moves to the front of the explicits and
+Metamod-protected mods are eligible: the orb does not respect metamods. The mod moves to the front of the explicits and
 `Item.FracturedCount` (saved) counts it. Every other currency keeps fractured mods: Chaos, Vaal and the other rerolls
 roll around them (they count towards the affix limits), Annulment and Divine skip them, Augmentation / Exalted insert
 after them, and Scouring removes everything else (the item stays magic so the mod still shows).
