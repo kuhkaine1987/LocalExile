@@ -373,6 +373,9 @@ Part of [Status](../Status.md); what to build next in this area is in
 - Bestiary: maps use their mission and Bestiary Atlas rules, including Bestial Rage on spawned beasts.
 - Abyss: pit, crack arms, wave, reward chest per instance. [Docs](../docs/game/league-encounters.md)
   Pit placement checks that players can walk around the rotated blockage on narrow paths.
+  Scarab of Multitudes: extra monsters once per arm (ESTIMATE; retail souls per chasm unknown). 3.29.3d, two scarabs,
+  one pit, three arms, kills at once: the client held 73 Abyss monsters after 10 kills (201 before the fix) and 75
+  after 99. Not checked live: staggered kills, several pits, reload mid-arm.
   3.29: Abyss is the only source of Abyss Jewels and Stygian Vises (not checked in the client).
   3.29: level 78+ final pits can open the Depths unaided (10% ESTIMATED), adding the Consort or a Crystal Spire.
   Atlas and Eagon pit stats add pits: Additional Pit Chance, Sustained Horde, Trail of Destruction
